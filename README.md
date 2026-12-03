@@ -7,7 +7,6 @@ Some of what I've built at Merlin:
 - a real-time voice agent (LiveKit Agents) that takes citizens' calls, finds the responsible department and transfers the call
 - a multi-tenant RAG system with an MCP server that makes municipal council documents searchable, from the crawler to the deployment
 - evals with LLM role-play callers, LLM judges and replays of real calls, so changes to prompts and code are measured before they ship
-- a shared GitHub Actions workflow that runs an agentic code review on every pull request in six repositories
 
 Mostly Python and TypeScript, with Postgres/pgvector, Langfuse, MCP, Next.js and Kubernetes.
 
