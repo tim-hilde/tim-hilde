@@ -1,6 +1,6 @@
 ### Hi, I'm Tim
 
-I build LLM systems that have to hold up in production. At [Merlin](https://www.hallomerlin.de) I work on an AI platform for German public administration: a phone assistant and a chatbot that answer citizens' questions for more than 90 municipalities. I came to engineering from philosophy and AI ethics research at TU Berlin; before Merlin I co-led a voice booking system for on-demand buses at TEQYARD.
+I build LLM systems that have to hold up in production. At [Merlin](https://www.hallomerlin.de) I work on an AI platform for German public administration: a phone assistant and a chatbot that answer citizens' questions for more than 100 municipalities. I came to engineering from philosophy and AI ethics research at TU Berlin; before Merlin I co-led a voice booking system for on-demand buses at TEQYARD.
 
 Some of what I've built at Merlin:
 
